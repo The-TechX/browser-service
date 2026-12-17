@@ -1,0 +1,14 @@
+services:
+  browser:
+    build: .
+    init: true
+    network_mode: host
+    shm_size: 1gb
+    restart: unless-stopped
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    healthcheck:
+      test: ["CMD", "curl", "-fsS", "http://127.0.0.1:9222/json/version"]
+      interval: 15s
+      timeout: 5s
+      retries: 4

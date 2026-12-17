@@ -1,0 +1,2 @@
+# Agent operating context
+Use native search for public research. For interactive tasks connect Playwright to the existing Chromium CDP endpoint; never launch a second engine. Use native WebSocket CDP for low-level inspection. Create and close a dedicated context per task. Never expose CDP externally, bypass access controls, or submit consequential actions without authorization. Keep credentials and session data out of logs and source control. Run npm test after changes. This is a trusted-host service, not a multi-tenant security boundary.
